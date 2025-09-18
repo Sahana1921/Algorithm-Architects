@@ -10,7 +10,7 @@ export default function GameContainer({ onScore }) {
       physics: { default: 'arcade' },
       scene: {
         preload() {
-          this.load.image('basket', '/assets/basket.png');
+          this.load.image('basket', 'https://png.pngtree.com/png-clipart/20201229/ourmid/pngtree-daily-cartoon-basket-clipart-png-image_2667002.jpg');
           this.load.image('num', '/assets/num.png');
         },
         create() {
